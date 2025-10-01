@@ -1,0 +1,33 @@
+Columnas importantes para el análisis de datos:
+
+ORDERDATE, YEAR_ID, MONTH_ID, QTR_ID, SALES, QUANTITYORDERED, PRODUCTLINE, DEALSIZE, COUNTRY, STATUS
+
+Columnas irrelevantes:
+
+Identificadores únicos -> ORDERNUMBER, ORDERLINENUMBER, PRODUCTCODE.
+Datos de contacto o dirección -> CUSTOMERNAME, PHONE, ADDRESSLINE1/2, CITY, STATE, POSTALCODE, CONTACTLASTNAME, CONTACTFIRSTNAME.
+Variables incompletas -> ADDRESSLINE2, STATE, TERRITORY
+
+¿Qué hacemos con este Data Set?
+
+Hacer series temporales de ventas por mes.
+Detectar tendencia y estacionalidad.
+Hacer regresiones causales (ej. cómo influye el país, el deal size o la categoría en las ventas).
+
+Análisis de imágen classic-cars (grafica la serie temporal de ventas para Autos Clasicos):
+
+Qué se observa en el gráfico:
+
+- Picos muy marcados → hay meses con ventas altísimas (ej. fin de 2003 y fin de 2004). Esto sugiere estacionalidad (podría ser época de cierre de año o temporada alta de pedidos).
+- Meses de bajas ventas → también se ven valles pronunciados.
+- Tendencia → no parece haber un crecimiento constante; más bien son ciclos de subas y bajas.
+
+Relación con los modelos:
+
+- Modelo de Nivel: no sería suficiente, porque la serie no es estable.
+- Modelo de Tendencia: tampoco encaja, no hay un crecimiento o decrecimiento claro.
+- Modelo Estacional: sí tiene sentido → esos picos que se repiten cada fin de año podrían modelarse.
+- Modelo de Estacionalidad + Tendencia: sería el más completo si se quiere pronosticar a futuro
+
+actualizar la columna del valor haciendo el precio/cantidad
+filtrar ventas por dia de cada producto para tener la demanda diaria de los 4 productos más vendidos y hacer la grafica para analizarla
